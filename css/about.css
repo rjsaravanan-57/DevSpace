@@ -1,0 +1,32 @@
+.about {
+    padding: 80px 20px;
+    background-color: #f8f8f9;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-subtitle {
+    color: #666;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.about h2 {
+    font-size: 40px;
+    color: #111439;
+    margin: 0 0 20px;
+    line-height: 1.2;
+}
+
+.about p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.7;
+}
